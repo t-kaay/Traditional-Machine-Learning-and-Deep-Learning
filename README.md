@@ -1,4 +1,4 @@
-# Traditional-Machine-Learning-and-Deep-Learning
+# Traditional-Machine-Learning-Vs-Deep-Learning
 Real world examples of Machine Learning Application and Deep Learning Application
 
 
